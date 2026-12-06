@@ -1,0 +1,13 @@
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\bin\Debug\net8.0\firstMod.deps.json
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\bin\Debug\net8.0\firstMod.dll
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\bin\Debug\net8.0\firstMod.pdb
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.csproj.AssemblyReference.cache
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.AssemblyInfoInputs.cache
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.AssemblyInfo.cs
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.csproj.CoreCompileInputs.cache
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.dll
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\refint\firstMod.dll
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.pdb
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\ref\firstMod.dll
+C:\Users\varda\Documents\My Games\Terraria\tModLoader\ModSources\firstMod\obj\Debug\net8.0\firstMod.csproj.Up2Date

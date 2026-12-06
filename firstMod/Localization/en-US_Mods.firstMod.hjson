@@ -1,0 +1,135 @@
+Items: {
+	WoodiamondSword: {
+		DisplayName: Woodiamond Sword
+		Tooltip: this item is a sword
+	}
+
+	SwordOfTheForrest: {
+		DisplayName: Sword Of The Forrest
+		Tooltip: ""
+	}
+
+	HealingMushroom: {
+		DisplayName: Healing Mushroom
+		Tooltip: ""
+	}
+
+	GildedGrenade: {
+		DisplayName: Gilded Grenade
+		Tooltip: ""
+	}
+
+	CoolSword: {
+		DisplayName: Cool Sword
+		Tooltip: ""
+	}
+
+	HealingArrow: {
+		DisplayName: Healing Arrow
+		Tooltip: ""
+	}
+
+	MagicGuitar: {
+		DisplayName: Magic Guitar
+		Tooltip: ""
+	}
+
+	Superrang: {
+		DisplayName: Superrang
+		Tooltip: ""
+	}
+
+	NoNameStaff: {
+		DisplayName: No Name Staff
+		Tooltip: ""
+	}
+
+	FrogJumper: {
+		DisplayName: Frog Jumper
+		Tooltip: ""
+	}
+
+	FastHook: {
+		DisplayName: Fast Hook
+		Tooltip: ""
+	}
+
+	FrogNinjaGear: {
+		DisplayName: Frog Ninja Gear
+		Tooltip: ""
+	}
+
+	FrozenAnkhShield: {
+		DisplayName: Frozen Ankh Shield
+		Tooltip: ""
+	}
+
+	HeroAnkhShield: {
+		DisplayName: Hero Ankh Shield
+		Tooltip: ""
+	}
+
+	MagiluminescentTerrasparkBoots: {
+		DisplayName: Magiluminescent Terraspark Boots
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	GildedGrenadeProjectile.DisplayName: Gilded Grenade Projectile
+	GildedGrenadeExplosion.DisplayName: Gilded Grenade Explosion
+	CoolSwordProjectile.DisplayName: Cool Sword Projectile
+	HealingArrowProjectile.DisplayName: Healing Arrow Projectile
+	MagicGuitarProjectile.DisplayName: Magic Guitar Projectile
+	SuperrangProj.DisplayName: Superrang Proj
+	SuperrangProjectile.DisplayName: Superrang Projectile
+	NoNameStaffHoldout.DisplayName: No Name Staff Holdout
+	NoNameStaffSpore.DisplayName: No Name Staff Spore
+	FastHookProj.DisplayName: Fast Hook Proj
+}
+
+NPCs: {
+	Herbkeeper: {
+		DisplayName: Herbkeeper
+
+		Chat: {
+			Line1: Fresh herbs for your next potion, traveler.
+			Line2: A little green goes a long way in the right bottle.
+			Line3: Take care around the Fireblossom; it likes the heat.
+		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	Worrior: {
+		DisplayName: Mercenary
+		HireButton: Hire (1p)
+		GearButton: Gear
+
+		Chat: {
+			Line1: One platinum gets my gun arm working for you.
+			Line2: Point me at a boss and keep out of my firing lane.
+			Line3: These Chlorophyte rounds should make short work of it.
+		}
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+}
